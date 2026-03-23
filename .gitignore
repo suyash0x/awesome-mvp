@@ -1,0 +1,18 @@
+# Node modules
+node_modules/
+
+dist/
+build/
+out/
+.env.*
+!.env.example
+
+# Mac system files
+.DS_Store
+
+.vscode/
+.idea/
+
+.node_repl_history
+# Docker
+docker-compose.override.yml
